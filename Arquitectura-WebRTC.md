@@ -31,6 +31,8 @@ Algúns routers que empregan NAT teñen unha restición chamada 'Symmetric NAT'.
 
 TURN salva esta restición abrindo unha conexión cun servidor TURN e transmitindo toda a información a través dese servidor. Só será empregado no caso de que non haxa outra alternativa, xa que require un procesamento extra.
 
+![SDP esquema](https://mdn.mozillademos.org/files/6117/webrtc-turn.png)
+
 ## SDP: Session Description Protocol:
 
 É un estándar que describe o contido multimedia da conexión: resolución, formatos, códecs, encriptación, etc...
