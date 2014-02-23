@@ -1,4 +1,4 @@
-Esta é unha traducción do artigo [Introduction to WebRTC architecture](https://developer.mozilla.org/en-US/docs/Web/Guide/API/WebRTC/WebRTC_architecture#The_entire_exchange_in_a_complicated_diagram) que crimos necesario traducir. WebRTC é unha tecnoloxía nova e toda información ao respecto é máis que benvida. WebRTC ten múltiples partes que para a xente que está comezando pode resultar un pouco fustrante e confuso. Este artigo trata de explicar dunha forma sinxela as partes que entran en acción nun servizo WebRTC.
+Esta é unha traducción do artigo [Introduction to WebRTC architecture](https://developer.mozilla.org/en-US/docs/Web/Guide/API/WebRTC/WebRTC_architecture#The_entire_exchange_in_a_complicated_diagram) que crimos necesario traducir. WebRTC é unha tecnoloxía nova e toda información ao respecto é máis que benvida. WebRTC ten múltiples partes que para a xente que está comezando pode resultar un pouco frustrante e confuso. Este artigo trata de explicar dunha forma sinxela as partes que entran en acción nun servizo WebRTC.
 
 ## ICE: Interactive Connectivity Establishment:
 
