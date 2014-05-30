@@ -1,6 +1,6 @@
 A arquitectura WebRTC de adtlántida está implementada cos seguintes softwares:
 
--[Socket.io](http://socket.io) e [node.js](http://node.js) como signaling, incoporado como código á mediateca, e seguindo as instruccións de interacción coas librerías de [Muazkhan](https://github.com/muaz-khan) (o noso grande inspirador no código) para realizar o live-streaming.
+-[Socket.io](http://socket.io) e [node.js](http://node.js) como signaling, incoporado como código á mediateca, e seguindo as instruccións de interacción coas librerías de [Muazkhan](https://github.com/muaz-khan) (o noso grande inspirador no código) para realizar o live-streaming con [webRTCbroadcasting](https://github.com/muaz-khan/WebRTC-Experiment/tree/master/webrtc-broadcasting).
 
 -[Stuntman](http://www.stunprotocol.org) como STUN server empregando o porto 3478 nunha máquina virtual propia da máquina servidora.Póde-se descargar o software desde o site que enlazamos.
 
