@@ -1,4 +1,4 @@
-A **arquitectura WebRTC de adtlántida **está implementada cos seguintes softwares:
+A arquitectura WebRTC de adtlántida está implementada cos seguintes softwares:
 
 -[Socket.io](http://socket.io) e [node.js](http://node.js) como signaling, incoporado como código á mediateca, e seguindo as instruccións de interacción coas librerías de [Muazkhan](https://github.com/muaz-khan) (o noso grande inspirador no código) para realizar o live-streaming.
 
