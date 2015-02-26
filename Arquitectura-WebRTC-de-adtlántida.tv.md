@@ -12,6 +12,8 @@ Consultando no foro de debate discusswebRTC Lulop da comunidade [Kurento] (http:
 
 Isto permítenos dar a opción de grabar directamente na mediateca os live-streamings emitidos no formato libre webm.
 
+http://www.kurento.org/docs/4.2.2/_images/RTC_session_pipeline.png
+
 
 
 
