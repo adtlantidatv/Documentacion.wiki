@@ -10,9 +10,9 @@ A arquitectura WebRTC de adtlántida inicialmente (e unha vez descartada a opci�
 
 Consultando no foro de debate discusswebRTC Lulop da comunidade [Kurento] (http://www.kurento.org/) recomendounos o seu software.Tras facer seguimento do seu desenvolvemento como testers, coa inclusión de one-to-many calls, finalmente incluímo-lo como media-server na nosa arquitectura e emprendimos a sustitución das librerías de Muazkhan polas de Kurento. O exemplo base do que partimos é [este] (http://www.kurento.org/docs/5.0.3/tutorials/node/tutorial-3-one2many.html).A información sobre a instalación do media-server pódese atopar [aquí] (http://kurento.com/docs/current/installation_guide.html).
 
-Isto permítenos dar a opción de grabar directamente na mediateca os live-streamings emitidos no formato libre webm.
+Isto permítenos dar a opción de grabar directamente na mediateca os live-streamings emitidos no formato libre webm.O obxecto RecorderEndPoint de Kurento é o utilizado para isto, polo que engadímolo ao exemplo one-to-many call do que partíamos como poderedes ver no código recollido neste github. 
 
-http://www.kurento.org/docs/4.2.2/_images/RTC_session_pipeline.png
+![RTC_session_pipeline] (http://www.kurento.org/docs/4.2.2/_images/RTC_session_pipeline.png)
 
 
 
