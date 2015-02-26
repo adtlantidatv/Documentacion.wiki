@@ -58,3 +58,4 @@ Traducción ao galego da información publicada polo equipo de desenvolvemento d
 Exemplos da aplicación desta arquitectura:
 
 [https://developer.mozilla.org/en-US/docs/Web/Guide/API/WebRTC/WebRTC_architecture#The_entire_exchange_in_a_complicated_diagram](https://developer.mozilla.org/en-US/docs/Web/Guide/API/WebRTC/WebRTC_architecture#The_entire_exchange_in_a_complicated_diagram)
+[http://www.kurento.org/docs/4.2.2/Architecture.html](http://www.kurento.org/docs/4.2.2/Architecture.html)
